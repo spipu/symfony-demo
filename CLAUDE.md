@@ -95,6 +95,10 @@ There are no automated tests — `website/tests/` exists but is empty.
 **Quality tooling notes:**
 - Deptrac config (`.depfile.mvc.yaml`) uses the `deptrac:` root key and `type: classLike` / `value:` collector syntax (new format since deptrac v2)
 
+## Git
+
+- Never add a `Co-Authored-By` trailer (or any other Claude attribution) to commit messages or PR descriptions.
+
 ## Maintainer Documentation Base (conditional)
 
 If the directory `~/git/claude/memory/` exists on the current machine, load it at session start **in addition to** this file (it is a git-synchronized documentation base, not the local auto-memory excluded by the self-sufficiency notice above):
